@@ -1,1 +1,132 @@
-
+#EXTM3U
+#EXTINF:-1 tvg-name="Al Jazeera" tvg-logo="https://pbs.twimg.com/profile_images/2121874285249568768/TaC_2soA_bigger.jpg",Al Jazeera
+https://prod-fastly-a.video.pscp.tv/Transcoding/v1/hls/2KoMYzQBAWrKzZ/non_transcode/atla/x-media-live-stream-atla/master_dynamic_highlatency.m3u8?type=live
+#EXTINF:-1 tvg-name="Al Jazeera Now" tvg-logo="https://pbs.twimg.com/profile_images/2121879683184623616/5zDeZIJW_bigger.jpg",Al Jazeera Now
+https://prod-fastly-a.video.pscp.tv/Transcoding/v1/hls/2XydqbYKKybYOj/non_transcode/atla/x-media-live-stream-atla/master_dynamic_delta.m3u8?type=live
+#EXTINF:-1 tvg-name="Al Arabiya" tvg-logo="https://pbs.twimg.com/profile_images/2020571683288129536/b_PEXEQB_400x400.jpg",Al Arabiya
+https://prod-fastly-a.video.pscp.tv/Transcoding/v1/hls/2lgBLokrmvAPrj/non_transcode/atla/x-media-live-stream-atla/master_dynamic_delta.m3u8?type=live
+#EXTINF:-1 tvg-name="Future TV" tvg-logo="https://pbs.twimg.com/profile_images/2513969942/1ro4nquli9d98ltodulv_reasonably_small.jpeg",Future TV
+https://live.kwikmotion.com/futurelive/ftv.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="2M Monde" tvg-logo="https://pbs.twimg.com/profile_images/1704245703264911360/HQ2YDvNO.jpg",2M Monde
+https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8
+#EXTINF:-1 tvg-name="Al Ekhbariya" tvg-logo="https://pbs.twimg.com/profile_images/1991964810083196928/XfALjbw5_400x400.jpg",Al Ekhbariya
+https://cdn-globecast.akamaized.net/live/eds/al_ekhbariya/hls_roku/index.m3u8
+#EXTINF:-1 tvg-name="Saudi Quran" tvg-logo="https://pbs.twimg.com/profile_images/1313539609268285442/86vzT1LT_400x400.jpg",Saudi Quran
+https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8
+#EXTINF:-1 tvg-name="Saudi Sunnah" tvg-logo="https://pbs.twimg.com/profile_images/1313541234477142016/8cxllKdl_400x400.jpg",Saudi Sunnah
+https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8
+#EXTINF:-1 tvg-name="Sudan TV" tvg-logo="https://pbs.twimg.com/media/HafqLCmW4AAypZE?format=jpg&name=medium",Sudan TV
+https://cdn-globecast.akamaized.net/live/eds/sudan_tv/hls_roku/index.m3u8
+#EXTINF:-1 tvg-name="DW Arabic" tvg-logo="https://pbs.twimg.com/profile_images/1799007452018741248/V6t_WFqU_400x400.jpg",DW Arabic
+https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8
+#EXTINF:-1 tvg-name="DW English" tvg-logo="https://pbs.twimg.com/profile_images/1799007452018741248/V6t_WFqU_400x400.jpg",DW English
+https://dwamdstream101.akamaized.net/hls/live/2015524/dwstream101/index.m3u8
+#EXTINF:-1 tvg-name="DW Deutsch" tvg-logo="https://pbs.twimg.com/profile_images/1799007452018741248/V6t_WFqU_400x400.jpg",DW Deutsch
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
+#EXTINF:-1 tvg-name="DW Espanol" tvg-logo="https://pbs.twimg.com/profile_images/1799007452018741248/V6t_WFqU_400x400.jpg",DW Espanol
+https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8
+#EXTINF:-1 tvg-name="Euronews PL" tvg-logo="https://pbs.twimg.com/profile_images/1594719574854868996/hsqeYIAX.jpg",Euronews PL
+https://cdn-euronews.akamaized.net/live/eds/euronews-pl/26382/index.m3u8
+#EXTINF:-1 tvg-name="Das Erste" tvg-logo="https://pbs.twimg.com/media/HaftTMvW0AAGS0X?format=jpg&name=medium",Das Erste
+https://derste247livede.akamaized.net/hls/live/658317/daserste_de/master.m3u8
+#EXTINF:-1 tvg-name="hr" tvg-logo="https://pbs.twimg.com/media/Haft_8NXsAAQhcN?format=jpg&name=medium",hr
+https://hrhls.akamaized.net/hls/live/2024525/hrhls/master.m3u8
+#EXTINF:-1 tvg-name="WDR" tvg-logo="https://pbs.twimg.com/profile_images/1544974325714927616/OR8xvE4E.jpg",WDR
+https://wdrfs247.akamaized.net/hls/live/681509/wdr_msl4_fs247/master.m3u8
+#EXTINF:-1 tvg-name="ABC News" tvg-logo="https://pbs.twimg.com/media/F8hJ2RAW8AA9Qn_.png",ABC News
+https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
+#EXTINF:-1 tvg-name="BBC News" tvg-logo="https://pbs.twimg.com/profile_images/2080234397593411584/K0RnE8tg_400x400.jpg",BBC News
+https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/pc_hd_abr_v2.m3u8
+#EXTINF:-1 tvg-name="tagesschau" tvg-logo="https://pbs.twimg.com/media/HafvptuWsAAtvB3?format=jpg&name=medium",tagesschau
+https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
+#EXTINF:-1 tvg-name="Sky News Australia" tvg-logo="https://pbs.twimg.com/profile_images/888510425360326657/vuphmkYO_400x400.jpg",Sky News Australia
+https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3u8
+#EXTINF:-1 tvg-name="CBC Radio One" tvg-logo="https://pbs.twimg.com/profile_images/1446133783921664000/1wHX3dBE.jpg",CBC Radio One
+https://cbcradiolive.akamaized.net/hls/live/2041037/ES_R1ETT/adaptive_128/chunklist_ao.m3u8
+#EXTINF:-1 tvg-name="India Today" tvg-logo="https://pbs.twimg.com/profile_images/989349593128161280/gopS0TIx.jpg",India Today
+https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8
+#EXTINF:-1 tvg-name="Las Estrellas" tvg-logo="https://pbs.twimg.com/profile_images/1353833828670816257/wnNw_PJJ_400x400.jpg",Las Estrellas
+https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
+#EXTINF:-1 tvg-name="Kurdsat News" tvg-logo="https://pbs.twimg.com/profile_images/1894338531016798208/t889VtLg.jpg",Kurdsat News
+https://hlspackager.akamaized.net/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS.m3u8
+#EXTINF:-1 tvg-name="MeTV" tvg-logo="https://pbs.twimg.com/profile_images/1536213333/metv.jpg",MeTV
+https://sr-live-weigel1.akamaized.net/out/v1/ec1a82ca1e6b438daf35445bfbec9ad8/index_5.m3u8
+#EXTINF:-1 tvg-name="LX News" tvg-logo="https://pbs.twimg.com/media/HafyKvUWAAAWJku?format=jpg&name=medium",LX News
+https://nbculocallive.akamaized.net/hls/live/2037096/lx/use1.m3u8
+#EXTINF:-1 tvg-name="Newsmax" tvg-logo="https://pbs.twimg.com/profile_images/1624247269288726528/YYg2xxKv.jpg",Newsmax
+https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
+#EXTINF:-1 tvg-name="Real Madrid TV" tvg-logo="https://pbs.twimg.com/media/HafzVViWgAI4FdG?format=jpg&name=medium",Real Madrid TV
+https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8
+#EXTINF:-1 tvg-name="Telemundo Puerto Rico" tvg-logo="https://pbs.twimg.com/media/Haj6Iy5W8AAlzTQ?format=jpg&name=medium",Telemundo Puerto Rico
+https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8
+#EXTINF:-1 tvg-name="NU TV" tvg-logo="https://pbs.twimg.com/profile_images/931171201833099264/zaXhI3wn.jpg",NU TV
+https://hlspackager.akamaized.net/live/DB/NU_TV/HLS/NU_TV.m3u8
+#EXTINF:-1 tvg-name="Qatar TV" tvg-logo="https://pbs.twimg.com/profile_images/1591715626262880257/MPurLNVY.jpg",Qatar TV
+https://live.kwikmotion.com/qtv1live/qtv1.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Qatar TV 2" tvg-logo="https://pbs.twimg.com/media/HahmLRGW4AAhIBT?format=jpg&name=medium",Qatar TV 2
+https://live.kwikmotion.com/qtv2live/qtv2.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="BBC Arabic" tvg-logo="https://pbs.twimg.com/media/G4-kfmkXwAAb-6z.jpg",BBC Arabic
+https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/t=3840/v=pv14/b=5070016/main.m3u8
+#EXTINF:-1 tvg-name="Akaal Channel" tvg-logo="https://pbs.twimg.com/media/Hahm8m2W8AAcZdR?format=jpg&name=medium",Akaal Channel
+https://cdn-globecast.akamaized.net/live/eds/akaal_tv/hls1_smart_akaal/akaal_tv.m3u8
+#EXTINF:-1 tvg-name="CNews" tvg-logo="https://pbs.twimg.com/media/G2FziKFWYAAjuo_.jpg",CNews
+https://hls-m015-live-aka-canalplus.akamaized.net/live/disk/cnews-clair-hd/hls-v3-hd-clair/cnews-clair-hd.m3u8
+#EXTINF:-1 tvg-name="Weathernews" tvg-logo="https://pbs.twimg.com/media/HahnqXJWIAEM7Fv?format=jpg&name=medium",Weathernews
+https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
+#EXTINF:-1 tvg-name="Angel TV Chinese" tvg-logo="https://pbs.twimg.com/media/HahopwAXYAArfEO?format=jpg&name=medium",Angel TV Chinese
+https://janya-digimix.akamaized.net/vglive-sk-999451/chinese/ngrp:angelchinese_all/playlist.m3u8
+#EXTINF:-1 tvg-name="ETV Josh" tvg-logo="https://pbs.twimg.com/media/HahpM_oWgAAjhjE?format=jpg&name=medium",ETV Josh
+https://cc-uyh1ow5zouoio.akamaized.net/WWBI/Amagi/ETV_Josh_IN/playlist.m3u8
+#EXTINF:-1 tvg-name="Arirang TV" tvg-logo="https://pbs.twimg.com/profile_images/2015829694684262410/l2Z_R1zu.jpg",Arirang TV
+https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Libya Al Watanya" tvg-logo="https://pbs.twimg.com/media/Hahp4nPW0AAbiF2?format=jpg&name=medium",Libya Al Watanya
+https://cdn-globecast.akamaized.net/live/eds/libya_al_watanya/hls_roku/index.m3u8
+#EXTINF:-1 tvg-name="TV5Monde Info" tvg-logo="https://pbs.twimg.com/profile_images/1975129158159118336/h30v0HcZ_400x400.jpg",TV5Monde Info
+https://ott.tv5monde.com/Content/HLS/Live/channel(info)/index.m3u8
+#EXTINF:-1 tvg-name="Zagros TV" tvg-logo="https://pbs.twimg.com/profile_images/1784906515930869760/RUKW9Rgz_400x400.jpg",Zagros TV
+https://hlspackager.akamaized.net/live/DB/ZAGROS_TV/HLS/ZAGROS_TV.m3u8
+#EXTINF:-1 tvg-name="KICC TV" tvg-logo="https://pbs.twimg.com/profile_images/1846557372006699008/vEziVWiA.jpg",KICC TV
+https://stream.mdc.akamaized.net/live/ngrp:kicctv_web/playlist.m3u8
+#EXTINF:-1 tvg-name="Alaraby" tvg-logo="https://pbs.twimg.com/profile_images/1569338900673449986/AkIDN5v7.jpg",Alaraby
+https://live.kwikmotion.com/alaraby1live/alaraby_abr/playlist.m3u8
+#EXTINF:-1 tvg-name="Alaraby 2" tvg-logo="https://pbs.twimg.com/media/HaijuDyXsAAuAHb?format=jpg&name=medium",Alaraby 2
+https://live.kwikmotion.com/alaraby2live/alaraby2.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Asharq Discovery" tvg-logo="https://pbs.twimg.com/media/HaikeLzWUAAoR9C?format=jpg&name=medium",Asharq Discovery
+https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8
+#EXTINF:-1 tvg-name="Asharq Documentary" tvg-logo="https://pbs.twimg.com/media/Haik59HWAAAX9pn?format=jpg&name=medium",Asharq Documentary
+https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8
+#EXTINF:-1 tvg-name="CNBC" tvg-logo="https://pbs.twimg.com/profile_images/1888475943867449344/NnzyIeqX.jpg",CNBC
+https://cnbc-live.akamaized.net/cnbc/master.m3u8
+#EXTINF:-1 tvg-name="Iran International" tvg-logo="https://pbs.twimg.com/media/Haj46xlWkAAE6Hl?format=jpg&name=medium",Iran International
+https://hlspackager.akamaized.net/live/DB/IRAN_INTERNATIONAL/HLS/IRAN_INTERNATIONAL.m3u8
+#EXTINF:-1 tvg-name="France 24 Arabic" tvg-logo="https://pbs.twimg.com/profile_images/1258139535654805504/x3YKHdfT.jpg",France 24 Arabic
+https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_900.m3u8
+#EXTINF:-1 tvg-name="France 24 English" tvg-logo="https://pbs.twimg.com/profile_images/1258139535654805504/x3YKHdfT.jpg",France 24 English
+https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_900.m3u8
+#EXTINF:-1 tvg-name="France 24 Espanol" tvg-logo="https://pbs.twimg.com/profile_images/1258139535654805504/x3YKHdfT.jpg",France 24 Espanol
+https://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_900.m3u8
+#EXTINF:-1 tvg-name="France 24 Francais" tvg-logo="https://pbs.twimg.com/profile_images/1258139535654805504/x3YKHdfT.jpg",France 24 Francais
+https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_900.m3u8
+#EXTINF:-1 tvg-name="Kanal 75" tvg-logo="https://pbs.twimg.com/profile_images/1405043760703184896/uhHLbJRv.jpg",Kanal 75
+https://kanal75xto-llhls.akamaized.net/live/Data/atg-kanal-15-02a-rr/HLS-Legacy-HL/atg-kanal-15-02a-rr.m3u8
+#EXTINF:-1 tvg-name="Cricket Gold" tvg-logo="https://pbs.twimg.com/media/HanpJIyW0AEu4ZL?format=jpg&name=medium",Cricket Gold
+https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8
+#EXTINF:-1 tvg-name="TVE" tvg-logo="https://pbs.twimg.com/profile_images/2116819384568029184/yhLBhZ0f_bigger.jpg",24h
+https://prod-fastly-p.video.pscp.tv/Transcoding/v1/hls/2MEdLkPbkdZAWd/non_transcode/pdxa/x-media-live-stream-pdxa/master_dynamic_delta.m3u8?type=live
+#EXTINF:-1 tvg-name="TRT Arabic" tvg-logo="https://pbs.twimg.com/profile_images/1882172588773756928/6n_STPDQ.jpg",TRT Arabic
+https://prod-fastly-p.video.pscp.tv/Transcoding/v1/hls/2nQkgeQRjqqBop/non_transcode/pdxa/x-media-live-stream-pdxa/master_dynamic_delta.m3u8?type=live
+#EXTINF:-1 tvg-name="Medi1TV" tvg-logo="https://pbs.twimg.com/profile_images/1363842535735652359/DMNEbk1j_400x400.jpg",Medi1TV
+https://prod-fastly-a.video.pscp.tv/Transcoding/v1/hls/2lgBRXMYrnALNd/non_transcode/atla/x-media-live-stream-atla/master_dynamic_delta.m3u8?type=live
+#EXTINF:-1 tvg-name="Shams News TV" tvg-logo="https://pbs.twimg.com/profile_images/1876291493293371392/H3fYnrY7_reasonably_small.jpg",Shams News TV
+https://prod-fastly-p.video.pscp.tv/Transcoding/v1/hls/YYJ4EmMQFtv963jCfaolmypootPd6XWWS_kZcEugsFGd_bjC5_QQ6iGrG9Mj_KG9yscjFSv0UpSEg5yLPfzybg/non_transcode/eu-central-1/periscope-replay-direct-prod-eu-central-1-public/master_dynamic_playlist.m3u8?type=live
+#EXTINF:-1 tvg-name="TGRT Haber" tvg-logo="https://pbs.twimg.com/profile_images/1483555622687846401/CvjoMRpy.jpg",TGRT Haber
+https://prod-fastly-a.video.pscp.tv/Transcoding/v1/hls/2NgdYzAKygrrrB/non_transcode/atla/x-media-live-stream-atla/master_dynamic_delta.m3u8?type=live
+#EXTINF:-1 tvg-name="Al Hadath" tvg-logo="https://unavatar.io/twitter/AlHadath",Al Hadath
+#EXTINF:-1 tvg-name="Al Ghad" tvg-logo="https://pbs.twimg.com/profile_images/2088993787531952128/k80D1iP5.jpg",Al Ghad
+https://prod-fastly-p.video.pscp.tv/Transcoding/v1/hls/2vyQYkrkllpaOB/non_transcode/pdxa/x-media-live-stream-pdxa/master_dynamic_playlist.m3u8?type=live
+#EXTINF:-1 tvg-name="Family Club FR" tvg-logo="https://pbs.twimg.com/media/HaoYy1RWMAApPcL?format=jpg&name=medium",Family Club FR
+https://det2odutvx3tz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-xjqxed9wi5nj8/FamilyClub_FR.m3u8
+#EXTINF:-1 tvg-name="BFM2" tvg-logo="https://pbs.twimg.com/media/Haob66JW4AAQdSZ?format=jpg&name=medium",BFM2
+https://doqummfqb4smz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-qm8ret4yib2ue/BFM2_FR.m3u8?ads.ads_cdn=cf&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.cdn=cf&ads.consent=%7BTC_STRING%7D&ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.privacy_values=%7BPRIVACY_VALUES%7D&ads.private1=%7BPRIVATE1%7D&ads.service_id=FR1400003Y0&ads.ssai_vendor=SSSLIVE&pb_type=pb-qm8ret4yib2ue_cloudfront_mediatailor
+#EXTINF:-1 tvg-name="BFM Business" tvg-logo="https://pbs.twimg.com/media/HaodLKDXIAEsegq?format=jpg&name=medium",BFM Business
+https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-4lxhg9h2vvjb1.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.consent=%7BTC_STRING%7D&ads.ssai_vendor=SSSLIVE&ads.privacy_values=%7BPRIVACY_VALUES%7D&ads.private1=%7BPRIVATE1%7D&ads.service_id=FRBD4100006OC
