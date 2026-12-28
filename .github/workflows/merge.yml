@@ -12,7 +12,7 @@ jobs:
           grep -v "^#EXTM3U" live.m3u >> all.m3u
           grep -v "^#EXTM3U" movies.m3u >> all.m3u
           grep -v "^#EXTM3U" series.m3u >> all.m3u
-          sed -i 's/TEST MOVIES/MOVIES/g; s/TEST SERIES/SERIES/g' all.m3u
+          sed -i 's/test movies/MOVIES/gi; s/test series/SERIES/gi' all.m3u
           perl -i -pe 's/^(#EXTINF:[^,]*?)(\s*,)/$1 group-title="LIVE"$2/ if /^#EXTINF/ && !/group-title=/' all.m3u
       - run: |
           git config user.name "github-actions"
