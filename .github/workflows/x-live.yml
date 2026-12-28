@@ -1,77 +1,68 @@
 name: X Live
+
 on:
-  workflow_dispatch:
   schedule:
-    - cron: '*/10 * * * *'
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
 permissions:
   contents: write
+
 jobs:
   update:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - run: pip install -U yt-dlp
-      - name: Update live.m3u
+
+      - name: Install yt-dlp
+        run: pip install -U yt-dlp
+
+      - name: Get X live streams
         run: |
-          python3 << 'PY'
-          import subprocess, pathlib, re, json, urllib.request
-          ids = ['2137460421724369331']
-          sources = [
-            'https://xcancel.com/AsharqNews/rss',
-            'https://nitter.poast.org/AsharqNews/rss',
-            'https://nitter.net/AsharqNews/rss',
-            'https://syndication.twitter.com/srv/timeline-profile/screen-name/AsharqNews',
+          cat > get_x.py << 'PY'
+          import subprocess
+
+          channels = [
+              {"name": "Asharq News", "username": "AsharqNews"},
+              {"name": "Alex Jones", "username": "RealAlexJones"},
+              # {"name": "Cuba", "username": "USERNAME_HERE"},
+              # {"name": "Channel 4", "username": "username4"},
           ]
-          for src in sources:
+
+          lines = ["#EXTM3U"]
+
+          for ch in channels:
+              url = f"https://x.com/{ch['username']}/live"
+              print("Checking:", ch["name"], url)
               try:
-                  req = urllib.request.Request(src, headers={'User-Agent':'Mozilla/5.0'})
-                  html = urllib.request.urlopen(req, timeout=15).read().decode('utf-8','ignore')
-                  found = re.findall(r'status/(\d{15,})', html)
-                  print(src, 'found', len(found))
-                  if found:
-                      ids += found
-                      break
+                  out = subprocess.check_output(
+                      ["yt-dlp", "--no-warnings", "-g", url],
+                      text=True, timeout=60, stderr=subprocess.STDOUT
+                  )
+                  stream = ""
+                  for line in out.splitlines():
+                      if ".m3u8" in line:
+                          stream = line.strip()
+                          break
+                  if stream:
+                      print(ch["name"], "is_live")
+                      lines.append(f'#EXTINF:-1 group-title="X Live",{ch["name"]}')
+                      lines.append(stream)
+                  else:
+                      print(ch["name"], "no m3u8 found")
               except Exception as e:
-                  print(src, 'failed:', e)
-          ids = list(dict.fromkeys(ids))[:25]
-          print('Checking:', ids)
-          url = ''
-          for sid in ids:
-              link = f'https://x.com/AsharqNews/status/{sid}'
-              r = subprocess.run(['yt-dlp','-j','--no-warnings',link], capture_output=True, text=True)
-              if r.returncode != 0:
-                  continue
-              try:
-                  info = json.loads(r.stdout.splitlines()[0])
-              except Exception:
-                  continue
-              print(sid, info.get('live_status'))
-              if info.get('live_status') != 'is_live':
-                  continue
-              g = subprocess.run(['yt-dlp','-g',link], capture_output=True, text=True)
-              if g.returncode == 0 and g.stdout.strip():
-                  url = g.stdout.strip().splitlines()[0]
-                  print('Live found:', link)
-                  break
-          if not url:
-              print('Not live'); raise SystemExit
-          p = pathlib.Path('live.m3u')
-          lines = p.read_text().splitlines() if p.exists() else ['#EXTM3U']
-          for i,l in enumerate(lines):
-              if 'Asharq News X' in l:
-                  lines[i+1] = url
-                  break
-          else:
-              lines += ['#EXTINF:-1 group-title="Live",Asharq News X', url]
-          p.write_text('\n'.join(lines)+'\n')
-          print('Updated:', url)
+                  print(ch["name"], "not live or error:", e)
+
+          with open("x.m3u", "w", encoding="utf-8") as f:
+              f.write("\n".join(lines) + "\n")
           PY
-      - name: Commit
+          python get_x.py
+          cat x.m3u
+
+      - name: Commit x.m3u
         run: |
           git config user.name "github-actions"
-          git config user.email "actions@github.com"
-          git add live.m3u
-          git diff --cached --quiet || (git commit -m "Update Asharq News X live" && git push)
+          git config user.email "github-actions@github.com"
+          git add x.m3u
+          git diff --cached --quiet || git commit -m "Update X Live"
+          git push
