@@ -137,9 +137,9 @@ https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4
 #EXTINF:-1 group-title="MOVIES",Tears of Steel (Test)
 https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4
 
-#EXTINF:-1 group-title="SERIES",SERIES S01 E01
+#EXTINF:-1 group-title="SERIES",Test Series S01 E01
 https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
-#EXTINF:-1 group-title="SERIES",SERIES S01 E02
+#EXTINF:-1 group-title="SERIES",Test Series S01 E02
 https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4
-#EXTINF:-1 group-title="SERIES",SERIES S01 E03
+#EXTINF:-1 group-title="SERIES",Test Series S01 E03
 https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4
