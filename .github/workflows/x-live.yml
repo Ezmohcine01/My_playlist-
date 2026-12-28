@@ -1,0 +1,41 @@
+name: X Live
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '*/10 * * * *'
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -U yt-dlp
+      - name: Update live.m3u
+        run: |
+          python3 << 'PY'
+          import subprocess, pathlib
+          r = subprocess.run(['yt-dlp','-g','https://x.com/AsharqNews/live'], capture_output=True, text=True)
+          url = r.stdout.strip().splitlines()[0] if r.returncode==0 and r.stdout.strip() else ''
+          if not url:
+              print('Not live'); raise SystemExit
+          p = pathlib.Path('live.m3u')
+          lines = p.read_text().splitlines() if p.exists() else ['#EXTM3U']
+          for i,l in enumerate(lines):
+              if 'Asharq News X' in l:
+                  lines[i+1] = url
+                  break
+          else:
+              lines += ['#EXTINF:-1 group-title="Live",Asharq News X', url]
+          p.write_text('\n'.join(lines)+'\n')
+          print('Updated:', url)
+          PY
+      - name: Commit
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add live.m3u
+          git diff --cached --quiet || (git commit -m "Update Asharq News X live" && git push)
