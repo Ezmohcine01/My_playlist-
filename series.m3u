@@ -1,8 +1,1 @@
 
-#EXTM3U
-#EXTINF:-1 group-title="Test Series",Test Series S01 E01
-https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
-#EXTINF:-1 group-title="Test Series",Test Series S01 E02
-https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4
-#EXTINF:-1 group-title="Test Series",Test Series S01 E03
-https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4
